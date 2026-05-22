@@ -1,0 +1,14 @@
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\bin\Debug\SoruBankasi.exe.config
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\bin\Debug\SoruBankasi.exe
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\bin\Debug\SoruBankasi.pdb
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.csproj.AssemblyReference.cache
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.FrmAnaMenu.resources
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.FrmKonular.resources
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.FrmSoruEkle.resources
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.FrmSoruListele.resources
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.FrmTestCoz.resources
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.Properties.Resources.resources
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.csproj.GenerateResource.cache
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.csproj.CoreCompileInputs.cache
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.exe
+C:\Users\schazen\Downloads\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi-GitHub-Duzeltilmis\SoruBankasi\obj\Debug\SoruBankasi.pdb
