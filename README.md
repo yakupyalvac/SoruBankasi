@@ -82,6 +82,10 @@ Projede 3 temel tablo bulunmaktadır:
 
 ## Veritabanı Diyagramı
 
+Aşağıda projede kullanılan veritabanı diyagramı gösterilmiştir:
+
+![Database Diagram](screenshots/database-diagram.png)
+
 Veritabanında tablolar arasında aşağıdaki ilişkiler bulunmaktadır:
 
 - Dersler → Konular: 1-N
@@ -206,41 +210,6 @@ Bu ekranda veritabanına kaydedilen sorular görüntülenir.
 ### Test Çöz
 
 Bu ekranda kayıtlı sorular rastgele şekilde kullanıcıya gösterilir. Kullanıcı cevap verdikten sonra aynı soru tekrar cevaplanamaz. Çözülen sorular tekrar gelmez. Tüm sorular bittiğinde kullanıcıya bilgi mesajı gösterilir.
-
-## GitHub'a Yüklerken Dikkat Edilmesi Gerekenler
-
-Aşağıdaki klasörlerin GitHub'a yüklenmesine gerek yoktur:
-
-```text
-.vs/
-bin/
-obj/
-```
-
-Bu klasörler Visual Studio tarafından otomatik oluşturulur.
-
-GitHub'a yüklenmesi gereken temel dosyalar:
-
-```text
-SoruBankasi.sln
-SoruBankasi/
-README.md
-.gitignore
-database.sql
-screenshots/
-```
-
-## Önerilen .gitignore
-
-```gitignore
-.vs/
-bin/
-obj/
-*.user
-*.suo
-*.cache
-*.log
-```
 
 ## Proje Durumu
 
