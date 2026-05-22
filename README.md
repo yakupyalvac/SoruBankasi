@@ -211,6 +211,28 @@ Bu ekranda veritabanına kaydedilen sorular görüntülenir.
 
 Bu ekranda kayıtlı sorular rastgele şekilde kullanıcıya gösterilir. Kullanıcı cevap verdikten sonra aynı soru tekrar cevaplanamaz. Çözülen sorular tekrar gelmez. Tüm sorular bittiğinde kullanıcıya bilgi mesajı gösterilir.
 
+## Uygulama Görselleri
+
+### Ana Menü
+
+![Ana Menü](screenshots/ana-menu.png)
+
+### Ders ve Konu Yönetimi
+
+![Ders ve Konu Yönetimi](screenshots/konular.png)
+
+### Soru Ekle
+
+![Soru Ekle](screenshots/soru-ekle.png)
+
+### Soruları Listele
+
+![Soruları Listele](screenshots/sorulari-listele.png)
+
+### Test Çöz
+
+![Test Çöz](screenshots/test-coz.png)
+
 ## Proje Durumu
 
 Projenin temel işlemleri çalışır durumdadır. Ders, konu ve soru ekleme işlemleri yapılabilir. Kullanıcı test çözme ekranında soruları rastgele sırayla cevaplayabilir.
